@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://geumjeong-math.vercel.app/sitemap.xml
